@@ -150,13 +150,13 @@ claude_cancer/
 #### MAF Subsidy Brackets (by Per Capita Household Income)
 | PCHI Range | Subsidy Rate |
 |------------|--------------|
-| $0 - $1,200 | 75% |
-| $1,201 - $1,800 | 60% |
-| $1,801 - $2,600 | 50% |
-| $2,601 - $3,500 | 40% |
-| $3,501 - $4,500 | 30% |
-| $4,501 - $5,500 | 20% |
-| $5,501 - $6,500 | 10% |
+| $0 - $1,200 | Up to 75% |
+| $1,201 - $2,000 | Up to 75% |
+| $2,001 - $2,800 | Up to 60% |
+| $2,801 - $3,600 | Up to 50% |
+| $3,601 - $4,500 | Up to 50% |
+| $4,501 - $5,500 | Up to 40% |
+| $5,501 - $6,500 | Up to 40% |
 | Above $6,500 | 0% |
 
 **Location in codebase:** `script.js` (lines 199-247)
@@ -255,4 +255,4 @@ Static HTML/JS Data
 
 ---
 
-*Last updated: January 2026*
+*Last updated: March 2026*
