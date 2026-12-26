@@ -16,13 +16,14 @@ claude_cancer/
 ├── treatment.html      # Treatment options by cancer type
 ├── costs.html          # Treatment costs & financing information
 ├── resources.html      # Support resources & contact information
+├── references.html     # Full data source citations & caveats
 ├── script.js           # Unified JavaScript for all pages
 └── styles.css          # Unified stylesheet
 ```
 
 ### Technology Stack
 - **Frontend:** Vanilla HTML5, CSS3, JavaScript (no frameworks)
-- **Charting:** Chart.js (loaded from CDN)
+- **Charting:** Chart.js 4.6.4 (loaded from CDN, version pinned)
 - **Fonts:** Google Fonts (Inter, Playfair Display)
 - **Design:** Responsive, mobile-first with breakpoints at 1024px, 768px, 480px
 
@@ -57,7 +58,7 @@ claude_cancer/
 - Stage-specific survival percentages
 - Comparison data for US cancer statistics
 
-**Location in codebase:** `script.js` (survivalData object, lines 262-395)
+**Location in codebase:** `script.js` (`survivalData` object inside `initSurvivalCharts()`)
 
 **Cancer types with survival data:**
 - Breast Cancer (Stages I-IV)
@@ -126,7 +127,7 @@ claude_cancer/
 | Smoking (former) | 1.45 | Tobacco research |
 | Low Physical Activity | 1.59 | Exercise oncology studies |
 
-**Location in codebase:** `script.js` (hazardRatios object, lines 594-608)
+**Location in codebase:** `script.js` (`hazardRatios` object)
 
 ---
 
@@ -159,7 +160,7 @@ claude_cancer/
 | $5,501 - $6,500 | Up to 40% |
 | Above $6,500 | 0% |
 
-**Location in codebase:** `script.js` (lines 199-247)
+**Location in codebase:** `script.js` (`initCostCalculator()`)
 
 ---
 
@@ -194,7 +195,7 @@ https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=P
 
 ### Chart.js
 ```
-https://cdn.jsdelivr.net/npm/chart.js
+https://cdn.jsdelivr.net/npm/chart.js@4.6.4/dist/chart.umd.min.js
 ```
 - Provides: JavaScript charting library for survival rate visualizations
 

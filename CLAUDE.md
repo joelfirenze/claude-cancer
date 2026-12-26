@@ -11,7 +11,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 No build tools, package manager, or framework. Pure HTML/CSS/JavaScript served as static files.
 
 - **To develop locally:** Open any `.html` file in a browser, or use any static file server (e.g., `python3 -m http.server`)
-- **External CDN dependency:** Chart.js (used in survival charts on index.html and survival.html)
+- **External CDN dependency:** Chart.js 4.6.4, version-pinned (used only for the survival charts on survival.html)
 - **Fonts:** Google Fonts (Inter, Playfair Display)
 - **Deployment:** GitHub Pages via Actions workflow (`.github/workflows/deploy.yml`), auto-deploys on push to `main`
 - **Live site:** https://joelfirenze.github.io/claude-cancer
