@@ -115,10 +115,10 @@ function initCancerFilters() {
                 const aRank = parseInt(a.getAttribute('data-prevalence')) || 999;
                 const bRank = parseInt(b.getAttribute('data-prevalence')) || 999;
                 return aRank - bRank;
-            } else if (sort === 'survival') {
-                const aSurvival = parseInt(a.getAttribute('data-survival')) || 0;
-                const bSurvival = parseInt(b.getAttribute('data-survival')) || 0;
-                return bSurvival - aSurvival;
+            } else if (sort === 'survival-high' || sort === 'survival-low') {
+                const aSurvival = parseFloat(a.getAttribute('data-survival')) || 0;
+                const bSurvival = parseFloat(b.getAttribute('data-survival')) || 0;
+                return sort === 'survival-high' ? bSurvival - aSurvival : aSurvival - bSurvival;
             } else if (sort === 'alpha') {
                 const aName = a.querySelector('h3')?.textContent || '';
                 const bName = b.querySelector('h3')?.textContent || '';
@@ -216,25 +216,25 @@ function calculateCosts(stage, hospital, treatment, pchi) {
         'metastatic': 1.5
     };
 
-    // MAF subsidy rates by PCHI
+    // MAF subsidy rates by PCHI (Singapore Citizens, MOH, effective 1 Oct 2024)
     const mafRates = {
-        '0-1200': 0.75,
-        '1201-2000': 0.75,
-        '2001-2800': 0.60,
-        '2801-3600': 0.50,
-        '3601-4500': 0.50,
-        '4501-5500': 0.40,
-        '5501-6500': 0.40,
-        'above-6500': 0
+        '0-2300': 0.75,
+        '2301-3600': 0.50,
+        '3601-7000': 0.40,
+        'above-7000': 0
     };
 
     // Calculate gross cost
     let baseCost = treatmentCosts[treatment]?.[hospital] || 50000;
     let gross = Math.round(baseCost * (stageMultiplier[stage] || 1));
 
-    // MediShield Life coverage estimate (simplified)
-    let medishieldRate = hospital === 'public-sub' ? 0.5 : (hospital === 'public-priv' ? 0.3 : 0.15);
-    let medishield = Math.round(gross * medishieldRate);
+    // MediShield Life (simplified): share of the bill within claim limits,
+    // less the deductible and 10%/5%/3% co-insurance, capped at $200,000/year
+    let claimableShare = hospital === 'public-sub' ? 0.5 : (hospital === 'public-priv' ? 0.3 : 0.15);
+    let claimable = gross * claimableShare;
+    let deductible = hospital === 'public-sub' ? 2000 : 3500; // Class C vs Class A, aged 80 and below
+    let medishield = Math.max(0, claimable - deductible - coInsurance(claimable, deductible));
+    medishield = Math.round(Math.min(medishield, 200000));
 
     // MAF subsidy (only for public subsidized and eligible drugs)
     let mafRate = mafRates[pchi] || 0;
@@ -245,6 +245,22 @@ function calculateCosts(stage, hospital, treatment, pchi) {
     let oop = gross - medishield - maf;
 
     return { gross, medishield, maf, oop };
+}
+
+// MediShield Life co-insurance: 10% on the first $5,000 of the claimable bill
+// (deductible included in that band), 5% on the next $5,000, 3% above $10,000
+function coInsurance(claimable, deductible) {
+    const bands = [[5000, 0.10], [10000, 0.05], [Infinity, 0.03]];
+    let total = 0;
+    let lower = deductible;
+    let prevTop = 0;
+    for (const [top, rate] of bands) {
+        const from = Math.max(lower, prevTop);
+        const to = Math.min(claimable, top);
+        if (to > from) total += (to - from) * rate;
+        prevTop = top;
+    }
+    return total;
 }
 
 function formatCurrency(amount) {

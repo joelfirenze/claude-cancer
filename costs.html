@@ -30,7 +30,7 @@
         </div>
 
         <div class="alert alert-info">
-            <strong>Note:</strong> Costs are estimates based on 2023&ndash;2024 data from published hospital fee schedules and industry reports. Actual costs vary significantly by hospital, treatment complexity, complications, and individual factors. Public hospital rates assume Singapore Citizen/PR at B2/C ward class. The cost calculator uses simplified formulas &mdash; consult your hospital billing department and Medical Social Worker for accurate estimates. See <a href="references.html#cost-data">References</a> for full source details and limitations.
+            <strong>Note:</strong> Treatment costs are estimates based on 2023&ndash;2024 data; MediShield Life, MediSave and MAF figures were updated to the rules in force in December 2026 from published hospital fee schedules and industry reports. Actual costs vary significantly by hospital, treatment complexity, complications, and individual factors. Public hospital rates assume Singapore Citizen/PR at B2/C ward class. The cost calculator uses simplified formulas &mdash; consult your hospital billing department and Medical Social Worker for accurate estimates. See <a href="references.html#cost-data">References</a> for full source details and limitations.
         </div>
 
         <!-- Quick Overview -->
@@ -477,7 +477,12 @@
                         <tr>
                             <td>CDL Drugs (Outpatient)</td>
                             <td>Yes</td>
-                            <td>$200 - $9,600/month depending on drug</td>
+                            <td>$200 - $12,800/month per primary cancer, depending on drug (check your drug on the CDL)</td>
+                        </tr>
+                        <tr>
+                            <td>Cancer Drug Services (e.g. supportive drugs, scans)</td>
+                            <td>Yes</td>
+                            <td>$4,500/year (one primary cancer); $9,000/year (more than one)</td>
                         </tr>
                         <tr>
                             <td>CDL Drugs (Inpatient)</td>
@@ -487,12 +492,12 @@
                         <tr>
                             <td>Non-CDL Drugs</td>
                             <td>No</td>
-                            <td>Full out-of-pocket</td>
+                            <td>Not claimable from MediShield Life or MediSave; some Integrated Shield Plan riders cover them</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <h4>MediShield Life Claim Limits (2024)</h4>
+                <h4>MediShield Life Claim Limits (current from 2026)</h4>
                 <table class="data-table">
                     <thead>
                         <tr>
@@ -503,19 +508,29 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td>Daily Ward Charges</td>
+                            <td>Normal Ward</td>
                             <td>B2/C</td>
-                            <td>$900/day (Normal) - $2,200/day (ICU)</td>
+                            <td>$830/day, plus an extra $800/day for the first 2 days</td>
+                        </tr>
+                        <tr>
+                            <td>Intensive Care Unit (ICU)</td>
+                            <td>B2/C</td>
+                            <td>$5,140/day</td>
                         </tr>
                         <tr>
                             <td>Surgical Procedure</td>
                             <td>B2/C</td>
-                            <td>$350 - $3,350 (by complexity)</td>
+                            <td>$240 - $3,900 (by complexity, Table 1 to Table 7)</td>
+                        </tr>
+                        <tr>
+                            <td>Outpatient Radiotherapy</td>
+                            <td>All</td>
+                            <td>$400 per external treatment; $620 brachytherapy; $460 stereotactic; $15,700 per radiosurgery course</td>
                         </tr>
                         <tr>
                             <td>Annual Claim Limit</td>
                             <td>All</td>
-                            <td>$150,000/year</td>
+                            <td>$200,000 per policy year (raised from $150,000 in April 2025)</td>
                         </tr>
                         <tr>
                             <td>Lifetime Claim Limit</td>
@@ -525,30 +540,65 @@
                     </tbody>
                 </table>
 
-                <h4>Deductible and Co-insurance</h4>
+                <h4>Deductible (per policy year)</h4>
                 <table class="data-table">
                     <thead>
                         <tr>
-                            <th>Age Group</th>
-                            <th>Annual Deductible</th>
-                            <th>Co-insurance</th>
+                            <th>Type of Care</th>
+                            <th>Aged 80 and below</th>
+                            <th>Aged 81 and above</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>Under 81</td>
-                            <td>$3,000</td>
-                            <td>3-10%</td>
+                            <td>Inpatient, Class C ward</td>
+                            <td>$2,000</td>
+                            <td>$2,750</td>
                         </tr>
                         <tr>
-                            <td>81-83</td>
-                            <td>$3,000</td>
-                            <td>5-10%</td>
+                            <td>Inpatient, Class B2/B2+/B1 ward</td>
+                            <td>$2,500</td>
+                            <td>$3,500</td>
                         </tr>
                         <tr>
-                            <td>84 and above</td>
-                            <td>$3,000</td>
-                            <td>5-10%</td>
+                            <td>Inpatient, Class A ward or private hospital</td>
+                            <td>$3,500</td>
+                            <td>$4,500</td>
+                        </tr>
+                        <tr>
+                            <td>Day surgery</td>
+                            <td>$1,500</td>
+                            <td>$2,000</td>
+                        </tr>
+                        <tr>
+                            <td>Outpatient treatment (incl. cancer drugs, radiotherapy)</td>
+                            <td>$500</td>
+                            <td>$500</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Age is your age next birthday. The inpatient deductible is scheduled to rise again from 1 April 2027; MOH has not yet published the new amounts.</p>
+
+                <h4>Co-insurance (same at every age)</h4>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Portion of claimable bill in the policy year</th>
+                            <th>You pay</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>First $5,000 (including the deductible)</td>
+                            <td>10%</td>
+                        </tr>
+                        <tr>
+                            <td>Next $5,000</td>
+                            <td>5%</td>
+                        </tr>
+                        <tr>
+                            <td>Above $10,000</td>
+                            <td>3%</td>
                         </tr>
                     </tbody>
                 </table>
@@ -570,33 +620,33 @@
                     <tbody>
                         <tr>
                             <td>Inpatient Hospital Stay</td>
-                            <td>$550 - $900/day</td>
-                            <td>Depends on ward class</td>
+                            <td>$1,130/day (first 2 days), then $400/day</td>
+                            <td>Day surgery: $830/day</td>
                         </tr>
                         <tr>
                             <td>Surgical Procedures</td>
-                            <td>$300 - $2,600</td>
+                            <td>$240 - $5,290</td>
                             <td>By table of operations</td>
                         </tr>
                         <tr>
-                            <td>Outpatient Chemotherapy</td>
-                            <td>$1,200/month</td>
-                            <td>For approved treatments</td>
+                            <td>Outpatient Cancer Drug Treatment</td>
+                            <td>$600 or $1,200/month</td>
+                            <td>$1,200 if the drug&rsquo;s MediShield Life limit is above $5,400; otherwise $600. CDL drugs only</td>
                         </tr>
                         <tr>
                             <td>Outpatient Radiotherapy</td>
-                            <td>$300/treatment</td>
-                            <td>Up to $3,000/month</td>
+                            <td>$80 - $3,750/treatment</td>
+                            <td>External $80; brachytherapy $360; stereotactic $325; radiosurgery $3,750</td>
                         </tr>
                         <tr>
-                            <td>Outpatient Immunotherapy</td>
-                            <td>$1,200/month</td>
-                            <td>CDL drugs only</td>
+                            <td>Cancer Drug Services and Cancer Scans</td>
+                            <td>$600/year</td>
+                            <td>Per patient</td>
                         </tr>
                         <tr>
-                            <td>CT/MRI/PET Scans</td>
-                            <td>$600/procedure</td>
-                            <td>Limit per visit</td>
+                            <td>Other Outpatient Scans (CT/MRI/PET)</td>
+                            <td>$600/year</td>
+                            <td>Per patient (raised from $300 in Jan 2026)</td>
                         </tr>
                         <tr>
                             <td>MediShield Life Premiums</td>
@@ -606,7 +656,7 @@
                         <tr>
                             <td>Private ISP Premiums</td>
                             <td>Additional Withdrawal Limits</td>
-                            <td>$900/year (under 40) to $2,200/year (80+)</td>
+                            <td>$300/year (age 1-40), $600/year (41-70), $900/year (71+)</td>
                         </tr>
                     </tbody>
                 </table>
@@ -671,6 +721,7 @@
                 <p>Provides subsidies for expensive outpatient drugs not fully covered by standard subsidies, including CDL cancer drugs.</p>
 
                 <h4>MAF Subsidy Tiers by Per Capita Household Income (PCHI)</h4>
+                <p>Rates for Singapore Citizens, effective 1 October 2024. Permanent Residents receive up to 20%.</p>
                 <table class="data-table">
                     <thead>
                         <tr>
@@ -681,43 +732,23 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td>≤$1,200</td>
-                            <td>Up to 75%</td>
+                            <td>$0 - $2,300</td>
+                            <td>75%</td>
                             <td>25% of drug cost</td>
                         </tr>
                         <tr>
-                            <td>$1,201 - $2,000</td>
-                            <td>Up to 75%</td>
-                            <td>25% of drug cost</td>
-                        </tr>
-                        <tr>
-                            <td>$2,001 - $2,800</td>
-                            <td>Up to 60%</td>
-                            <td>40% of drug cost</td>
-                        </tr>
-                        <tr>
-                            <td>$2,801 - $3,600</td>
-                            <td>Up to 50%</td>
+                            <td>$2,301 - $3,600</td>
+                            <td>50%</td>
                             <td>50% of drug cost</td>
                         </tr>
                         <tr>
-                            <td>$3,601 - $4,500</td>
-                            <td>Up to 50%</td>
-                            <td>50% of drug cost</td>
-                        </tr>
-                        <tr>
-                            <td>$4,501 - $5,500</td>
-                            <td>Up to 40%</td>
+                            <td>$3,601 - $7,000</td>
+                            <td>40%</td>
                             <td>60% of drug cost</td>
                         </tr>
                         <tr>
-                            <td>$5,501 - $6,500</td>
-                            <td>Up to 40%</td>
-                            <td>60% of drug cost</td>
-                        </tr>
-                        <tr>
-                            <td>&gt;$6,500</td>
-                            <td>Not eligible</td>
+                            <td>&gt;$7,000</td>
+                            <td>Not eligible (may be extended on appeal in exceptional cases)</td>
                             <td>100% of drug cost</td>
                         </tr>
                     </tbody>
@@ -727,7 +758,7 @@
                 <div class="info-box">
                     <p><strong>PCHI = Total Gross Monthly Household Income ÷ Number of Household Members</strong></p>
                     <p>Example: Family of 4 with total income of $8,000/month</p>
-                    <p>PCHI = $8,000 ÷ 4 = $2,000/month → Eligible for up to 75% MAF subsidy</p>
+                    <p>PCHI = $8,000 ÷ 4 = $2,000/month → Eligible for 75% MAF subsidy (Singapore Citizen)</p>
                 </div>
 
                 <h4>Applying for MAF</h4>
@@ -868,14 +899,10 @@
                     <div class="form-group">
                         <label for="calc-pchi">PCHI ($/month):</label>
                         <select id="calc-pchi" class="form-select">
-                            <option value="0-1200">$0 - $1,200</option>
-                            <option value="1201-2000">$1,201 - $2,000</option>
-                            <option value="2001-2800">$2,001 - $2,800</option>
-                            <option value="2801-3600">$2,801 - $3,600</option>
-                            <option value="3601-4500">$3,601 - $4,500</option>
-                            <option value="4501-5500">$4,501 - $5,500</option>
-                            <option value="5501-6500">$5,501 - $6,500</option>
-                            <option value="above-6500">&gt;$6,500</option>
+                            <option value="0-2300">$0 - $2,300</option>
+                            <option value="2301-3600">$2,301 - $3,600</option>
+                            <option value="3601-7000">$3,601 - $7,000</option>
+                            <option value="above-7000">&gt;$7,000</option>
                         </select>
                     </div>
                 </div>
@@ -903,7 +930,7 @@
                         <span class="cost-value" id="oop-cost">-</span>
                     </div>
                 </div>
-                <p class="disclaimer-text">* This is a rough estimate only. Actual costs depend on specific treatments, complications, and individual circumstances. Consult hospital billing and MSW for accurate estimates.</p>
+                <p class="disclaimer-text">* This is a rough estimate only. It assumes one policy year, a patient aged 80 or below, the MediShield Life deductible for a Class C ward (subsidised) or Class A ward (private), 10%/5%/3% co-insurance, and MAF rates for Singapore Citizens. Actual costs depend on specific treatments, complications, and individual circumstances. Consult hospital billing and MSW for accurate estimates.</p>
             </div>
         </section>
 
@@ -911,8 +938,8 @@
         <section class="citations-section">
             <h3>Data Sources & Citations</h3>
             <ul class="citation-list">
-                <li><strong>Ministry of Health Singapore</strong> - MediShield Life, MediSave, MediFund guidelines 2024. <a href="https://www.moh.gov.sg" target="_blank">moh.gov.sg</a></li>
-                <li><strong>Cancer Drug List (CDL)</strong> - MOH Singapore, 2024. <a href="https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/medishield-life/cancer-drug-list/" target="_blank">MOH CDL</a></li>
+                <li><strong>Ministry of Health Singapore / CPF Board</strong> - MediShield Life, MediSave, MAF and MediFund rules, checked December 2026. <a href="https://www.moh.gov.sg" target="_blank">moh.gov.sg</a></li>
+                <li><strong>Cancer Drug List (CDL)</strong> - MOH Singapore, updated 1 Dec 2026. <a href="https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/medishield-life/cancer-drug-list/" target="_blank">MOH CDL</a></li>
                 <li><strong>Singapore Cancer Society</strong> - Financial assistance programs. <a href="https://www.singaporecancersociety.org.sg" target="_blank">singaporecancersociety.org.sg</a></li>
                 <li><strong>Hospital Fee Benchmarks</strong> - Compiled from public hospital fee schedules 2023-2024</li>
                 <li><strong>MAF Guidelines</strong> - Agency for Integrated Care. <a href="https://www.aic.sg" target="_blank">aic.sg</a></li>

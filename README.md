@@ -32,7 +32,7 @@ Then visit `http://localhost:8000`.
 
 ## Data Sources
 
-See [DATA_SOURCES.md](DATA_SOURCES.md) for full citations, including Singapore Cancer Registry, SEER/NCI, GLOBOCAN 2022, NCCN Guidelines 2024, and MOH Singapore fee schedules.
+See [DATA_SOURCES.md](DATA_SOURCES.md) for full citations, including Singapore Cancer Registry Annual Report 2023, SEER/NCI, GLOBOCAN 2022, NCCN Guidelines (accessed December 2026), and MOH Singapore / CPF financing rules. Data last updated December 2026.
 
 ## Disclaimer
 

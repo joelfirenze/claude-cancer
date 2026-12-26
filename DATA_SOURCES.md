@@ -33,14 +33,15 @@ claude_cancer/
 
 ### 1. Singapore Cancer Registry
 
-**Source:** Singapore Cancer Registry Annual Report 2022
-**URL:** https://www.nrdo.gov.sg/publications/cancer
+**Source:** Singapore Cancer Registry Annual Report 2023 (published Dec 2025, data 2019-2023)
+**URL:** https://www.nrdo.gov.sg/publications/singapore-cancer-registry-annual-report-2023/
 **Used for:**
-- Total case counts (87,716 cases from 2018-2022)
-- Daily new case rate (48 cases/day)
-- Mortality rate (72 deaths per 100,000)
+- Total case counts (91,574 cases from 2019-2023)
+- Daily new case rate (50 cases/day)
+- Mortality rate (age-standardised 71.9, shown as 72 deaths per 100,000)
+- Overall 5-year survival (61.4%)
 - Cancer prevalence rankings
-- 5-year survival rates by cancer type
+- 5-year age-standardised relative survival by cancer type (reported by sex only; bladder and nasopharyngeal not reported, so older estimates are shown and labelled)
 
 **Location in codebase:** `index.html` (data attributes on cancer cards)
 
@@ -82,10 +83,11 @@ claude_cancer/
 
 ---
 
-### 4. NCCN Clinical Practice Guidelines 2024
+### 4. NCCN Clinical Practice Guidelines (accessed December 2026)
 
-**Source:** National Comprehensive Cancer Network
+**Source:** National Comprehensive Cancer Network, plus US FDA approvals since 2024
 **URL:** https://www.nccn.org/
+**Versions checked (Dec 2026):** Breast v10.2026, Colon v3.2026, Rectal v2.2026, NSCLC v2.2027, Prostate v2.2027, Hepatocellular v2.2026, Gastric v4.2026, Head & Neck v3.2026
 
 **Used for:**
 - Treatment protocols by cancer type and stage
@@ -94,7 +96,7 @@ claude_cancer/
 - Drug reference information
 - Side effect management guidelines
 
-**Location in codebase:** `treatment.html` (99.4 KB of treatment protocols)
+**Location in codebase:** `treatment.html` (full sections for breast, colorectal, lung and prostate, each with an "Updates since 2024" box)
 
 **Cancer types covered:**
 - Prostate, Breast, Colorectal, Lung, Liver, Stomach
@@ -141,24 +143,26 @@ claude_cancer/
 
 **Used for:**
 
-#### MediShield Life Coverage Rates
-| Hospital Setting | Coverage Rate |
-|------------------|---------------|
-| Public Subsidized | 50% |
-| Public Private | 30% |
-| Private Hospital | 15% |
+#### MediShield Life Estimate (simplified)
+Share of the bill assumed to fall within MediShield Life claim limits:
 
-#### MAF Subsidy Brackets (by Per Capita Household Income)
+| Hospital Setting | Claimable Share | Deductible assumed |
+|------------------|-----------------|--------------------|
+| Public Subsidized | 50% | $2,000 (Class C, aged 80 and below) |
+| Public Private | 30% | $3,500 (Class A) |
+| Private Hospital | 15% | $3,500 (Class A) |
+
+Co-insurance: 10% on the first $5,000 (deductible included), 5% on the next $5,000, 3% above $10,000. Payout capped at the $200,000 policy-year limit. Source: MOH / CPF MediShield Life pages, checked December 2026 (limits applicable from 1 June 2026).
+
+#### MAF Subsidy Brackets (Singapore Citizens, effective 1 Oct 2024)
 | PCHI Range | Subsidy Rate |
 |------------|--------------|
-| $0 - $1,200 | Up to 75% |
-| $1,201 - $2,000 | Up to 75% |
-| $2,001 - $2,800 | Up to 60% |
-| $2,801 - $3,600 | Up to 50% |
-| $3,601 - $4,500 | Up to 50% |
-| $4,501 - $5,500 | Up to 40% |
-| $5,501 - $6,500 | Up to 40% |
-| Above $6,500 | 0% |
+| $0 - $2,300 | 75% |
+| $2,301 - $3,600 | 50% |
+| $3,601 - $7,000 | 40% |
+| Above $7,000 | 0% (appeal possible) |
+
+Permanent Residents: up to 20%. Source: https://www.moh.gov.sg/healthcare-schemes-subsidies/subsidies-for-maf-drugs-public-healthcare-institutions
 
 **Location in codebase:** `script.js` (`initCostCalculator()`)
 

@@ -47,15 +47,15 @@
         <!-- Quick Statistics -->
         <section class="section">
             <h2 style="text-align: center; margin-bottom: var(--spacing-lg);">Cancer in Singapore: Key Statistics</h2>
-            <p style="text-align: center; color: var(--color-gray-600); margin-bottom: var(--spacing-xl);">Data from Singapore Cancer Registry Annual Report 2022 (2018-2022)</p>
+            <p style="text-align: center; color: var(--color-gray-600); margin-bottom: var(--spacing-xl);">Data from Singapore Cancer Registry Annual Report 2023 (2019-2023)</p>
 
             <div class="stats-grid">
                 <div class="stat-card">
-                    <div class="stat-card__value">87,716</div>
-                    <div class="stat-card__label">Total Cases (2018-2022)</div>
+                    <div class="stat-card__value">91,574</div>
+                    <div class="stat-card__label">Total Cases (2019-2023)</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-card__value">48</div>
+                    <div class="stat-card__value">50</div>
                     <div class="stat-card__label">New Cases Daily</div>
                 </div>
                 <div class="stat-card">
@@ -63,14 +63,14 @@
                     <div class="stat-card__label">Deaths per 100,000</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-card__value">&#8593; Improved</div>
-                    <div class="stat-card__label">Overall Survival Trend</div>
+                    <div class="stat-card__value">61.4%</div>
+                    <div class="stat-card__label">Overall 5-Year Survival</div>
                 </div>
             </div>
 
             <div class="citation">
-                <span class="citation__source">Source:</span> Singapore Cancer Registry Annual Report 2022, National Registry of Diseases Office.
-                <a href="https://www.nrdo.gov.sg/publications/cancer" target="_blank">View Full Report</a>
+                <span class="citation__source">Source:</span> Singapore Cancer Registry Annual Report 2023, National Registry of Diseases Office (published Dec 2025). Survival figures are 5-year age-standardised relative survival; the report gives these by sex only.
+                <a href="https://www.nrdo.gov.sg/publications/singapore-cancer-registry-annual-report-2023/" target="_blank">View Full Report</a>
             </div>
         </section>
 
@@ -102,7 +102,7 @@
 
             <div class="cancer-grid" id="cancer-grid">
                 <!-- Male Cancers -->
-                <div class="cancer-card" data-cancer="prostate" data-gender="male" data-survival="89.2" onclick="selectCancer('prostate')">
+                <div class="cancer-card" data-cancer="prostate" data-gender="male" data-prevalence="1" data-survival="90.3" onclick="selectCancer('prostate')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Prostate Cancer</h3>
                         <span class="cancer-card__gender">Male</span>
@@ -110,21 +110,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">Most common cancer in Singapore males</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">7,515</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">8,114</div>
+                            <div class="cancer-card__stat-label">Cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">89.2%</div>
+                            <div class="cancer-card__stat-value">90.3%</div>
                             <div class="cancer-card__stat-label">5-Year Survival</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill excellent" style="width: 89.2%"></div>
+                        <div class="survival-meter__fill excellent" style="width: 90.3%"></div>
                     </div>
                 </div>
 
                 <!-- Breast Cancer -->
-                <div class="cancer-card" data-cancer="breast" data-gender="female" data-survival="82" onclick="selectCancer('breast')">
+                <div class="cancer-card" data-cancer="breast" data-gender="female" data-prevalence="2" data-survival="84.2" onclick="selectCancer('breast')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Breast Cancer</h3>
                         <span class="cancer-card__gender">Female</span>
@@ -132,21 +132,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">Most common cancer in Singapore females</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">13,193</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">13,935</div>
+                            <div class="cancer-card__stat-label">Cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~82%</div>
+                            <div class="cancer-card__stat-value">84.2%</div>
                             <div class="cancer-card__stat-label">5-Year Survival</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill excellent" style="width: 82%"></div>
+                        <div class="survival-meter__fill excellent" style="width: 84.2%"></div>
                     </div>
                 </div>
 
                 <!-- Colorectal Cancer -->
-                <div class="cancer-card" data-cancer="colorectal" data-gender="both" data-survival="62" onclick="selectCancer('colorectal')">
+                <div class="cancer-card" data-cancer="colorectal" data-gender="both" data-prevalence="3" data-survival="64.4" onclick="selectCancer('colorectal')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Colorectal Cancer</h3>
                         <span class="cancer-card__gender">Both</span>
@@ -154,21 +154,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">2nd most common in both genders</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">12,704</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">12,950</div>
+                            <div class="cancer-card__stat-label">Cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~62%</div>
+                            <div class="cancer-card__stat-value">M 64.2% · F 64.6%</div>
                             <div class="cancer-card__stat-label">5-Year Survival</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill moderate" style="width: 62%"></div>
+                        <div class="survival-meter__fill moderate" style="width: 64.4%"></div>
                     </div>
                 </div>
 
                 <!-- Lung Cancer -->
-                <div class="cancer-card" data-cancer="lung" data-gender="both" data-survival="26" onclick="selectCancer('lung')">
+                <div class="cancer-card" data-cancer="lung" data-gender="both" data-prevalence="4" data-survival="32.5" onclick="selectCancer('lung')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Lung Cancer</h3>
                         <span class="cancer-card__gender">Both</span>
@@ -176,21 +176,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">Top cause of cancer mortality</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">9,293</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">9,732</div>
+                            <div class="cancer-card__stat-label">Cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~26%</div>
+                            <div class="cancer-card__stat-value">M 24.2% · F 40.7%</div>
                             <div class="cancer-card__stat-label">5-Year Survival</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill poor" style="width: 26%"></div>
+                        <div class="survival-meter__fill fair" style="width: 32.5%"></div>
                     </div>
                 </div>
 
                 <!-- Liver Cancer -->
-                <div class="cancer-card" data-cancer="liver" data-gender="both" data-survival="18" onclick="selectCancer('liver')">
+                <div class="cancer-card" data-cancer="liver" data-gender="both" data-prevalence="5" data-survival="27.8" onclick="selectCancer('liver')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Liver Cancer</h3>
                         <span class="cancer-card__gender">Both</span>
@@ -198,21 +198,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">Often diagnosed at advanced stages</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~4,500</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">3,148</div>
+                            <div class="cancer-card__stat-label">Male cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~18%</div>
-                            <div class="cancer-card__stat-label">5-Year Survival</div>
+                            <div class="cancer-card__stat-value">M 27.8%</div>
+                            <div class="cancer-card__stat-label">5-Year Survival (male; female not reported)</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill poor" style="width: 18%"></div>
+                        <div class="survival-meter__fill poor" style="width: 27.8%"></div>
                     </div>
                 </div>
 
                 <!-- Stomach Cancer -->
-                <div class="cancer-card" data-cancer="stomach" data-gender="both" data-survival="32" onclick="selectCancer('stomach')">
+                <div class="cancer-card" data-cancer="stomach" data-gender="both" data-prevalence="6" data-survival="37.5" onclick="selectCancer('stomach')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Stomach Cancer</h3>
                         <span class="cancer-card__gender">Both</span>
@@ -220,21 +220,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">More common in males</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~3,200</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">1,713</div>
+                            <div class="cancer-card__stat-label">Male cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~32%</div>
-                            <div class="cancer-card__stat-label">5-Year Survival</div>
+                            <div class="cancer-card__stat-value">M 37.5%</div>
+                            <div class="cancer-card__stat-label">5-Year Survival (male; female not reported)</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill fair" style="width: 32%"></div>
+                        <div class="survival-meter__fill fair" style="width: 37.5%"></div>
                     </div>
                 </div>
 
                 <!-- Uterine Cancer -->
-                <div class="cancer-card" data-cancer="uterus" data-gender="female" data-survival="78" onclick="selectCancer('uterus')">
+                <div class="cancer-card" data-cancer="uterus" data-gender="female" data-prevalence="7" data-survival="73.3" onclick="selectCancer('uterus')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Uterine Cancer</h3>
                         <span class="cancer-card__gender">Female</span>
@@ -242,21 +242,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">4th most common in females</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~3,500</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">3,424</div>
+                            <div class="cancer-card__stat-label">Cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~78%</div>
+                            <div class="cancer-card__stat-value">73.3%</div>
                             <div class="cancer-card__stat-label">5-Year Survival</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill good" style="width: 78%"></div>
+                        <div class="survival-meter__fill good" style="width: 73.3%"></div>
                     </div>
                 </div>
 
                 <!-- Ovarian Cancer -->
-                <div class="cancer-card" data-cancer="ovary" data-gender="female" data-survival="45" onclick="selectCancer('ovary')">
+                <div class="cancer-card" data-cancer="ovary" data-gender="female" data-prevalence="8" data-survival="45.3" onclick="selectCancer('ovary')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Ovarian Cancer</h3>
                         <span class="cancer-card__gender">Female</span>
@@ -264,21 +264,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">Often detected late due to subtle symptoms</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~2,400</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">1,899</div>
+                            <div class="cancer-card__stat-label">Cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~45%</div>
+                            <div class="cancer-card__stat-value">45.3%</div>
                             <div class="cancer-card__stat-label">5-Year Survival</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill moderate" style="width: 45%"></div>
+                        <div class="survival-meter__fill moderate" style="width: 45.3%"></div>
                     </div>
                 </div>
 
                 <!-- Lymphoma -->
-                <div class="cancer-card" data-cancer="lymphoma" data-gender="both" data-survival="68" onclick="selectCancer('lymphoma')">
+                <div class="cancer-card" data-cancer="lymphoma" data-gender="both" data-prevalence="9" data-survival="62.8" onclick="selectCancer('lymphoma')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Lymphoma</h3>
                         <span class="cancer-card__gender">Both</span>
@@ -286,21 +286,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">Hodgkin and Non-Hodgkin types</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~3,800</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">5,799</div>
+                            <div class="cancer-card__stat-label">Lymphoid cancers (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~68%</div>
+                            <div class="cancer-card__stat-value">M 62.6% · F 63.0%</div>
                             <div class="cancer-card__stat-label">5-Year Survival</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill moderate" style="width: 68%"></div>
+                        <div class="survival-meter__fill moderate" style="width: 62.8%"></div>
                     </div>
                 </div>
 
                 <!-- Thyroid Cancer -->
-                <div class="cancer-card" data-cancer="thyroid" data-gender="female" data-survival="95" onclick="selectCancer('thyroid')">
+                <div class="cancer-card" data-cancer="thyroid" data-gender="female" data-prevalence="10" data-survival="89.8" onclick="selectCancer('thyroid')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Thyroid Cancer</h3>
                         <span class="cancer-card__gender">Female</span>
@@ -308,21 +308,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">Highly treatable with excellent prognosis</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~2,800</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">1,886</div>
+                            <div class="cancer-card__stat-label">Female cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~95%</div>
-                            <div class="cancer-card__stat-label">5-Year Survival</div>
+                            <div class="cancer-card__stat-value">F 89.8%</div>
+                            <div class="cancer-card__stat-label">5-Year Survival (female; male not reported)</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill excellent" style="width: 95%"></div>
+                        <div class="survival-meter__fill excellent" style="width: 89.8%"></div>
                     </div>
                 </div>
 
                 <!-- Kidney Cancer -->
-                <div class="cancer-card" data-cancer="kidney" data-gender="male" data-survival="72" onclick="selectCancer('kidney')">
+                <div class="cancer-card" data-cancer="kidney" data-gender="male" data-prevalence="11" data-survival="67.4" onclick="selectCancer('kidney')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Kidney Cancer</h3>
                         <span class="cancer-card__gender">Male</span>
@@ -330,21 +330,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">More common in males over 60</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~1,800</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">1,867</div>
+                            <div class="cancer-card__stat-label">Male cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~72%</div>
-                            <div class="cancer-card__stat-label">5-Year Survival</div>
+                            <div class="cancer-card__stat-value">M 67.4%</div>
+                            <div class="cancer-card__stat-label">5-Year Survival (male; female not reported)</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill good" style="width: 72%"></div>
+                        <div class="survival-meter__fill moderate" style="width: 67.4%"></div>
                     </div>
                 </div>
 
                 <!-- Bladder Cancer -->
-                <div class="cancer-card" data-cancer="bladder" data-gender="male" data-survival="75" onclick="selectCancer('bladder')">
+                <div class="cancer-card" data-cancer="bladder" data-gender="male" data-prevalence="12" data-survival="75" onclick="selectCancer('bladder')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Bladder Cancer</h3>
                         <span class="cancer-card__gender">Male</span>
@@ -353,11 +353,11 @@
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
                             <div class="cancer-card__stat-value">~1,600</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-label">Cases (2018-2022, est.)</div>
                         </div>
                         <div class="cancer-card__stat">
                             <div class="cancer-card__stat-value">~75%</div>
-                            <div class="cancer-card__stat-label">5-Year Survival</div>
+                            <div class="cancer-card__stat-label">Older estimate: not reported in SCR 2023</div>
                         </div>
                     </div>
                     <div class="survival-meter">
@@ -366,7 +366,7 @@
                 </div>
 
                 <!-- Pancreatic Cancer -->
-                <div class="cancer-card" data-cancer="pancreas" data-gender="both" data-survival="10" onclick="selectCancer('pancreas')">
+                <div class="cancer-card" data-cancer="pancreas" data-gender="both" data-prevalence="13" data-survival="14" onclick="selectCancer('pancreas')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Pancreatic Cancer</h3>
                         <span class="cancer-card__gender">Both</span>
@@ -374,21 +374,21 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">Often diagnosed at advanced stage</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~1,500</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">2,983</div>
+                            <div class="cancer-card__stat-label">Cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~10%</div>
+                            <div class="cancer-card__stat-value">M 12.9% · F 15.2%</div>
                             <div class="cancer-card__stat-label">5-Year Survival</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill poor" style="width: 10%"></div>
+                        <div class="survival-meter__fill poor" style="width: 14%"></div>
                     </div>
                 </div>
 
                 <!-- Nasopharyngeal Cancer -->
-                <div class="cancer-card" data-cancer="nasopharyngeal" data-gender="male" data-survival="60" onclick="selectCancer('nasopharyngeal')">
+                <div class="cancer-card" data-cancer="nasopharyngeal" data-gender="male" data-prevalence="14" data-survival="60" onclick="selectCancer('nasopharyngeal')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Nasopharyngeal Cancer</h3>
                         <span class="cancer-card__gender">Male</span>
@@ -397,11 +397,11 @@
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
                             <div class="cancer-card__stat-value">~1,400</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-label">Cases (2018-2022, est.)</div>
                         </div>
                         <div class="cancer-card__stat">
                             <div class="cancer-card__stat-value">~60%</div>
-                            <div class="cancer-card__stat-label">5-Year Survival</div>
+                            <div class="cancer-card__stat-label">Older estimate: not reported in SCR 2023</div>
                         </div>
                     </div>
                     <div class="survival-meter">
@@ -410,7 +410,7 @@
                 </div>
 
                 <!-- Cervical Cancer -->
-                <div class="cancer-card" data-cancer="cervix" data-gender="female" data-survival="65" onclick="selectCancer('cervix')">
+                <div class="cancer-card" data-cancer="cervix" data-gender="female" data-prevalence="15" data-survival="62.4" onclick="selectCancer('cervix')">
                     <div class="cancer-card__header">
                         <h3 class="cancer-card__name">Cervical Cancer</h3>
                         <span class="cancer-card__gender">Female</span>
@@ -418,16 +418,16 @@
                     <p style="color: var(--color-gray-600); font-size: 0.875rem; margin-bottom: var(--spacing-sm);">Preventable with HPV vaccination & screening</p>
                     <div class="cancer-card__stats">
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~1,200</div>
-                            <div class="cancer-card__stat-label">Cases (2018-2022)</div>
+                            <div class="cancer-card__stat-value">1,146</div>
+                            <div class="cancer-card__stat-label">Cases (2019-2023)</div>
                         </div>
                         <div class="cancer-card__stat">
-                            <div class="cancer-card__stat-value">~65%</div>
+                            <div class="cancer-card__stat-value">62.4%</div>
                             <div class="cancer-card__stat-label">5-Year Survival</div>
                         </div>
                     </div>
                     <div class="survival-meter">
-                        <div class="survival-meter__fill moderate" style="width: 65%"></div>
+                        <div class="survival-meter__fill moderate" style="width: 62.4%"></div>
                     </div>
                 </div>
             </div>
@@ -455,7 +455,7 @@
                 </ul>
 
                 <div class="citation" style="margin-top: var(--spacing-lg);">
-                    <span class="citation__source">Data Sources:</span> Singapore Cancer Registry 2022, SEER (Surveillance, Epidemiology, and End Results) Program, GLOBOCAN 2022
+                    <span class="citation__source">Data Sources:</span> Singapore Cancer Registry 2023, SEER (Surveillance, Epidemiology, and End Results) Program, GLOBOCAN 2022
                 </div>
             </div>
         </section>
@@ -489,7 +489,7 @@
                 <div>
                     <h4>Data Sources</h4>
                     <ul>
-                        <li><a href="https://www.nrdo.gov.sg/publications/cancer" target="_blank">SG Cancer Registry</a></li>
+                        <li><a href="https://www.nrdo.gov.sg/publications/singapore-cancer-registry-annual-report-2023/" target="_blank">SG Cancer Registry</a></li>
                         <li><a href="https://seer.cancer.gov/statfacts/" target="_blank">SEER Statistics</a></li>
                         <li><a href="https://gco.iarc.who.int/" target="_blank">GLOBOCAN</a></li>
                         <li><a href="https://www.nccn.org/" target="_blank">NCCN Guidelines</a></li>
@@ -507,7 +507,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 CancerInsight SG. For educational purposes only. Data sources compiled 2024. <a href="references.html">View all references &amp; caveats</a></p>
+                <p>&copy; 2026 CancerInsight SG. For educational purposes only. Data updated Dec 2026. <a href="references.html">View all references &amp; caveats</a></p>
                 <a href="https://buymeacoffee.com/joelfirenze" target="_blank" class="bmc-link">&#9749; Buy me a coffee</a>
             </div>
         </div>
